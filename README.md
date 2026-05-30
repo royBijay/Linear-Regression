@@ -1,0 +1,1 @@
+Built a machine learning model to predict sales based on advertising spending across TV, Radio, and Newspaper. Performed data cleaning, exploratory analysis, and regression modeling to identify which marketing channels most affect sales and to improve budget decisions.
